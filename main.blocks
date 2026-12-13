@@ -1,0 +1,35 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="IGtQSK^]b)7vo1*A6]BY">mySprite</variable><variable id="YcSX~A)suFZX/ytR3lGl">mySprite2</variable><variable id="@{wd41_9S84ZOd)qsZsK">myEnemy</variable><variable id="C3vD^f~F:$a?*S5NRH?!">spr</variable><variable id="c]`O%.LTIc6=6YC1smR`">dir</variable><variable type="KIND_SpriteKind" id="vhrnf$D=WCxf/vE(}(Tf">Player</variable><variable type="KIND_SpriteKind" id="R8VP;c3LzFt!#38:)EB=">Projectile</variable><variable type="KIND_SpriteKind" id="atxT-{W7i*]~}L%oH.M]">Food</variable><variable type="KIND_SpriteKind" id="]}gx71hwrcUcEr*V^XmH">Enemy</variable></variables><block type="pxt-on-start" id="Edf~W%X=yj9%`HVhRI0-" x="0" y="0"><statement name="HANDLER"><block type="gameSplash" id="mT4Fz}nnyW+`l7kgklG9"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="title"><shadow type="text" id="}5,Xkd7MsZUg3Zb:B;1P"><field name="TEXT">IT'S VERITY!!!!!!</field></shadow></value><value name="subtitle"><shadow type="text" id="^J$)smDW3)f7Zh,=:1[Y"><field name="TEXT">RUN AS FAST AS YOU CAN FROM HIM!!OR U R DEAD.</field></shadow></value><next><block type="variables_set" id="ru*h92yR1~TU:$KDh~_|"><field name="VAR" id="IGtQSK^]b)7vo1*A6]BY">mySprite</field><value name="VALUE"><shadow type="math_number" id="sUB(N^g%2r]wLlVG0!16"><field name="NUM">0</field></shadow><block type="rcRender_getRenderSpriteVariable" id="i4!+~f3MJQkxYHypE?i4"></block></value><next><block type="set_current_tilemap" id="}frK{b;CMRy4;uPvVJUq"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="2xFE=BU|?{pq7tLb[[5u"><field name="tilemap">tilemap`level1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level1"}}</data></shadow></value><next><block type="variables_set" id="*7xu1MtTJSX~]B{*x$6M"><field name="VAR" id="YcSX~A)suFZX/ytR3lGl">mySprite2</field><value name="VALUE"><shadow type="math_number" id=",4W`=Obe61ny~+`{i!3|"><field name="NUM">0</field></shadow><block type="spritescreate" id="J?LL65rf)Bs,rLLm@0M."><value name="img"><shadow type="screen_image_picker" id="8xbX+zs(}7lx(a`XS-=c"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . 5 5 . . . . . . . 
+. . . . . 5 5 5 5 5 5 5 . . . . 
+. . . . 5 5 5 5 5 5 5 5 5 . . . 
+. . . 5 5 5 5 5 5 5 5 5 5 5 . . 
+. . . 5 5 5 5 f 5 5 5 f 5 5 . . 
+. . 5 5 5 5 5 5 5 5 5 5 5 5 . . 
+. . 5 5 5 5 f 5 5 5 5 5 f 5 5 . 
+. . . 5 5 5 f f f 5 5 f f 5 5 . 
+. . . 5 5 5 5 5 f f f 5 5 5 5 . 
+. . . . 5 5 5 5 5 5 5 5 5 5 . . 
+. . . . . . . . . . 5 5 5 . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="rh8%A(%/nv}PaaHjL],^"><field name="MEMBER">Enemy</field></shadow></value></block></value><next><block type="spriteFollowOtherSprite" id="]hxjGV.(YqTNtoF61+py"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="?TDN@@NA,N*O9peo2c)0"><field name="VAR" id="YcSX~A)suFZX/ytR3lGl">mySprite2</field></block></value><value name="target"><block type="variables_get" id="4=AkH{Xzz4.c*[Vt2:ix"><field name="VAR" id="IGtQSK^]b)7vo1*A6]BY">mySprite</field></block></value><value name="speed"><shadow type="math_number" id="c`k~.M?|vdoD0CXG)x;6"><field name="NUM">10</field></shadow></value><next><block type="mapplaceontile" id="v1yM=2;22F_2;}~(.`0e"><value name="sprite"><block type="variables_get" id=":|%o6dK9~.@N)|-z$Jai"><field name="VAR" id="YcSX~A)suFZX/ytR3lGl">mySprite2</field></block></value><value name="loc"><shadow type="mapgettile" id="|qKv{bUo-;1GhgHrDhu:"><value name="col"><shadow type="math_number" id="zv^,{;r:YY3p**F[H{64"><field name="NUM">14</field></shadow></value><value name="row"><shadow type="math_number" id="S`0pzFa8mS6#lmOe]!#0"><field name="NUM">8</field></shadow></value></shadow></value></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="variables_get_reporter" id="QVKa3y/wLaBA}CVp#-H_" disabled-reasons="pxt_automatic_disabled" x="118" y="240"><field name="VAR" id="C3vD^f~F:$a?*S5NRH?!">spr</field></block><block type="spritesoverlap" id="|4oHx?mD*53S?p;faiv[" x="586" y="278"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="V;s_yFS9$VW80+G}yD{@" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id=".e-E|;MYNk2qqP6c|;ms"><field name="MEMBER">Player</field></shadow></value><value name="HANDLER_DRAG_PARAM_otherSprite"><block type="argument_reporter_custom" id="$liA?0-lc25J.U4)u6ZA" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">otherSprite</field></block></value><value name="otherKind"><shadow type="spritekind" id="{|0XCI%e5`Dm@|$jgR.!"><field name="MEMBER">Enemy</field></shadow></value><statement name="HANDLER"><block type="music_playable_play" id="p}Y;9~9P;*g|m$JPN;{5"><field name="playbackMode">music.PlaybackMode.LoopingInBackground</field><value name="toPlay"><shadow type="music_melody_playable" id="_y6S1c9(P!pxhI^5.+7#"><field name="melody">music.siren</field></shadow></value><next><block type="gamesetbackgroundimage" id="9iN{nB8NG8T6ew`3W4Ca"><data>{"commentRefs":[],"fieldData":{}}</data><value name="img"><shadow type="background_image_picker" id="uxDQnaVX*PTwM:y;Y?iX"><field name="img">img`
+f f f f f f f f f f 1 f f f f f 
+f f f f f 1 1 f f 1 1 1 f f f f 
+f f f f f f 1 1 1 1 f f f f f f 
+f f f f f f f 1 1 f f f f f f f 
+f f f f f f f 1 f f f f f f f f 
+f f f f 1 f f f f f f f 1 f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f 1 1 f f f f f f f f 1 f f 
+f f f f f 1 1 f f f f f 1 1 f f 
+f f f f f f 1 1 1 1 1 1 1 f f f 
+f f f f f f f f f f f f 1 f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><next><block type="gameOver2" id="Vj%/r@xG=Sq`4$R-umZk"><value name="win"><shadow type="toggleWinLose" id="H:77oeZdKD{^;5Dk%},u"><field name="win">false</field></shadow></value></block></next></block></next></block></statement></block><block type="variables_get_reporter" id="s_2n+eV1u/zk]8dvbrLh" disabled-reasons="pxt_automatic_disabled" x="292" y="314"><field name="VAR" id="C3vD^f~F:$a?*S5NRH?!">spr</field></block></xml>
